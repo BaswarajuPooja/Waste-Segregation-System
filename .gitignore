@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.venv/
+.env
+
+# Data & models (keep artifacts local)
+/data/**
+!/data/README.md
+/models/**
+!/models/.gitkeep
+/runs/**
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
